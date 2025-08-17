@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  /* Colors */
+  --color-primary: #fbba00;
+  --color-secondary: #5a3d2b;
+  --color-accent: #f4eed9;
+  --color-border: #1f0a00;
+}
+
+@layer base {
+  html {
+    font-size: 20px;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto pr-4 pl-4;
+  }
+  .neubrutalism-text {
+    -webkit-text-stroke: 3px #000;
+    text-shadow: 6px 6px 0px #000;
+  }
+}
