@@ -24,7 +24,26 @@
     @apply mx-auto pr-4 pl-4;
   }
   .neubrutalism-text {
-    -webkit-text-stroke: 3px #000;
-    text-shadow: 6px 6px 0px #000;
+    text-shadow:
+      -1px -1px 0 black,
+      1px -1px 0 black,
+      -1px 1px 0 black,
+      6px 6px 0 black;
+  }
+  .neubrutalism-text-sm {
+    text-shadow:
+      -1px -1px 0 black,
+      1px -1px 0 black,
+      -1px 1px 0 black,
+      5px 5px 0 black;
+  }
+  .word-spacing-wide {
+    word-spacing: 0.15em;
+  }
+  .word-spacing-wider {
+    word-spacing: 0.25em;
+  }
+  .word-spacing-widest {
+    word-spacing: 0.5em;
   }
 }
